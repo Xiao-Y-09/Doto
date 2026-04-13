@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- 声明这是一个 HTML5 文档，让浏览器用最新标准来解析页面 -->
+
+<html lang="en">
+<!-- 整个网页的最外层容器，lang="en" 表示页面默认语言是英语，可以改成 "zh" 表示中文 -->
+
+  <head>
+  <!-- 页面的"身份证"部分，用户看不到，全是给浏览器看的配置信息 -->
+
+    <meta charset="UTF-8" />
+    <!-- 字符编码设为 UTF-8，这样中文、日文、emoji 等都能正常显示，不会变成乱码 -->
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- 设置浏览器标签页上的小图标，指向 public 文件夹里的 favicon.svg 图片 -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 让页面宽度自动适配设备屏幕宽度，手机上看不会缩成很小的一团 -->
+
+    <title>my-app</title>
+    <!-- 浏览器标签页上显示的标题文字，可以改成"我的日记本"之类你喜欢的名字 -->
+
+  </head>
+
+  <body>
+  <!-- 页面的"身体"，所有用户能看到的内容都在这里 -->
+
+    <div id="root"></div>
+    <!-- 一个空盒子，React 会把你写的所有界面（日记、计划表等）塞进这个盒子里显示 -->
+
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- 加载 main.jsx 脚本，这是整个应用的启动入口，它会去找 App.jsx 并渲染页面 -->
+
+  </body>
+
+</html>
+<!-- 网页结束 -->
